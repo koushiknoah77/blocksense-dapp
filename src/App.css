@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small global tweaks */
+html,body,#root { height:100% }
+body { background: #f6f7fb; font-family: Inter, system-ui, sans-serif; }
